@@ -10,6 +10,12 @@ Claude 예약작업용 프롬프트 모음입니다. Notion "뮤즈 프롬프트
 | `prompts/claude-cardnews-prompt-v2-toon-theme.md` | 매일 카드뉴스(8장) 제작용. 인스타툰 테마 적용. |
 | `prompts/claude-reel-prompt.md` | 릴스 제작용. 공시 교실 날짜에는 반드시 릴스 제작. |
 
+## 테마
+
+| 파일 | 용도 |
+| --- | --- |
+| `themes/night-owl-dashboard-theme.md` | 개인 대시보드 "밤 올빼미 브리핑룸" 테마 스펙. 색상·폰트·캐릭터·애니메이션 수치와 복붙용 생성 프롬프트 포함. |
+
 ## 규칙 요약
 
 - 숫자는 출처 문서에 있는 것만 사용하고, 없으면 만들지 말고 `[확인 필요]` 표시.
@@ -26,8 +32,7 @@ Claude 예약작업에 프롬프트와 함께 첨부해야 캐릭터가 매번 �
 - 릴스 작업: `images/owl-character-v3.png` + `images/cardnews-cover-sample-toon.webp`
 - 인스타툰 4컷 참고: `images/owl-toon-ep1-panel1-v2.png` ~ `panel4-v2.png`
 
-> 이미지 파일은 GitHub 커넥터가 바이너리 업로드를 지원하지 않아 이 저장소에 아직 올라가 있지 않습니다.
-> Notion "뮤즈 프롬프트" 페이지에서 확인하거나, 로컬 파일에서 직접 추가해 주세요.
+> 이미지 파일은 `images/` 폴더에 올라가 있습니다.
 
 ## 관련 링크
 
